@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>智能电工照明 · 每日洞察 2026-12-01</title>
+<style>
+  :root{
+    --paper:#FFFFFF; --ink:#14181C; --ink2:#39424C; --muted:#6B7784;
+    --line:#E6E4DE; --line2:#D0CDC3; --card:#FAFAF8;
+    --green:#018C39; --green-d:#0A5B2B; --green-t:#EAF5EE;
+    --red:#B4472E; --red-t:#FBEEE9;
+    --amber:#8A6412; --amber-t:#FBF3E2;
+    --blue:#2C6FB5; --blue-t:#EAF1F9;
+    --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",SimSun,serif;
+    --sans:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  body{margin:0;background:var(--paper);color:var(--ink);font:13px/1.8 var(--sans);-webkit-font-smoothing:antialiased}
+  a{color:var(--green-d);text-decoration:none;border-bottom:1px solid rgba(1,140,57,.3)}
+  .wrap{max-width:760px;margin:0 auto;padding:0 20px 60px}
+
+  .top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);font-size:11.5px;color:var(--muted)}
+  .top .in{max-width:760px;margin:0 auto;padding:9px 20px;display:flex;justify-content:space-between;gap:12px}
+  .top b{color:var(--ink2);font-weight:600}
+  .top .dot{display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--green);margin-right:6px;vertical-align:1px}
+
+  header{padding:26px 0 18px;border-bottom:2px solid var(--ink)}
+  .kick{font-size:10.5px;letter-spacing:.16em;color:var(--green);font-weight:700}
+  h1{margin:9px 0 4px;font:700 25px/1.25 var(--serif);letter-spacing:-.01em}
+  .sub{font-size:12.5px;color:var(--ink2)}
+  .meta{margin-top:11px;font-size:11.5px;color:var(--muted);display:flex;flex-wrap:wrap;gap:0 10px}
+  .meta span{white-space:nowrap}
+  .pill{display:inline-block;border:1px solid var(--line2);border-radius:2px;padding:1px 7px;color:var(--ink2);font-variant-numeric:tabular-nums}
+
+  section{padding:30px 0 4px}
+  .sh{display:flex;align-items:baseline;gap:9px;border-bottom:1px solid var(--line2);padding-bottom:8px;margin-bottom:14px}
+  .sh .n{font:700 12px/1 var(--sans);color:var(--green);letter-spacing:.04em}
+  .sh h2{margin:0;font:700 15.5px/1.4 var(--sans);letter-spacing:.01em;flex:1}
+  .sh .en{font-size:10px;letter-spacing:.14em;color:#9AA3AD;text-transform:uppercase}
+  .note{font-size:11.5px;color:var(--muted);margin:-4px 0 14px}
+
+  .it{border-left:3px solid var(--green);background:var(--card);padding:13px 15px 12px;margin:0 0 12px}
+  .it.b{border-left-color:var(--blue)} .it.r{border-left-color:var(--red)} .it.a{border-left-color:#C9A227}
+  .it h3{margin:0 0 6px;font:700 14px/1.55 var(--sans);letter-spacing:0}
+  .it p{margin:0 0 7px;color:var(--ink2)}
+  .it p:last-of-type{margin-bottom:0}
+  .tag{display:inline-block;font:700 10.5px/1.6 var(--sans);padding:0 6px;border-radius:2px;margin-right:6px;vertical-align:1px;letter-spacing:.02em}
+  .tag.g{background:var(--green-t);color:var(--green-d)}
+  .tag.b{background:var(--blue-t);color:var(--blue)}
+  .tag.r{background:var(--red-t);color:var(--red)}
+  .tag.a{background:var(--amber-t);color:var(--amber)}
+  .do{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line2);font-size:12.5px;color:var(--ink)}
+  .do b{color:var(--green-d)}
+  .src{margin-top:6px;font-size:11px;color:var(--muted)}
+
+  .cats{display:grid;gap:10px}
+  .cat{border:1px solid var(--line);border-top:2px solid var(--green);padding:11px 14px 12px;background:#fff}
+  .cat h4{margin:0 0 5px;font:700 13.5px/1.5 var(--sans)}
+  .cat .st{font-size:10.5px;font-weight:700;color:var(--green);margin-left:6px}
+  .cat .st.no{color:#9AA3AD}
+  .cat p{margin:0;color:var(--ink2);font-size:12.5px}
+  .cat .do{margin-top:7px;padding-top:7px;font-size:12px}
+
+  table{width:100%;border-collapse:collapse;font-size:11.5px;margin:6px 0 4px}
+  th,td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+  thead th{background:var(--ink);color:#fff;font-weight:600;font-size:11px;letter-spacing:.02em;border:0}
+  td i{display:block;font-style:normal;color:var(--muted);font-size:10.5px;margin-top:2px}
+  tr.base td{background:var(--green-t)}
+  tr.base td:first-child{box-shadow:inset 3px 0 0 var(--green)}
+
+  .radar{list-style:none;margin:0;padding:0}
+  .radar li{display:grid;grid-template-columns:74px 1fr;gap:12px;padding:11px 0;border-bottom:1px solid var(--line)}
+  .radar .d{font:700 11px/1.6 var(--sans);color:var(--ink2);font-variant-numeric:tabular-nums}
+  .radar .d i{display:block;font-style:normal;font-weight:400;color:var(--muted);font-size:10px}
+  .radar h4{margin:0 0 3px;font:700 13px/1.55 var(--sans)}
+  .radar p{margin:0;font-size:12.5px;color:var(--ink2)}
+  .radar .lv{display:inline-block;font-size:10px;font-weight:700;padding:0 5px;margin-left:6px;border-radius:2px;vertical-align:1px}
+  .lv.now{background:var(--red-t);color:var(--red)}
+  .lv.soon{background:var(--amber-t);color:var(--amber)}
+  .lv.far{background:var(--green-t);color:var(--green-d)}
+
+  .cut{border:1px solid #E8C9C1;border-left:3px solid var(--red);background:var(--red-t);padding:10px 13px;font-size:12px;color:var(--ink2);margin:14px 0 0}
+  .cut b{color:var(--red)}
+
+  footer{margin-top:38px;border-top:1px solid var(--line2);padding-top:14px;font-size:11px;line-height:1.75;color:var(--muted)}
+  footer b{color:var(--ink2)}
+
+  @media (max-width:560px){
+    table{display:block;overflow-x:auto;white-space:nowrap}
+    table thead,table tbody{display:table;width:100%;min-width:520px}
+    h1{font-size:21px}
+    .it{padding:12px 13px}
+    .radar li{grid-template-columns:1fr;gap:3px}
+    .top .in{padding:8px 14px}
+  }
+  @media print{
+    @page{size:A4;margin:12mm 11mm}
+    body{font-size:9.2pt;line-height:1.65}
+    .top{display:none}
+    .wrap{max-width:none;padding:0}
+    header{padding-top:0}
+    section{padding:10px 0 0}
+    .sh{margin-bottom:9px}
+    .it{padding:9px 11px;margin-bottom:8px}
+    .src{margin-top:4px}
+    .it,.cat,table,.radar li{break-inside:avoid}
+    a{color:inherit;border:0}
+    .it{background:#FAFAF8}
+  }
+</style>
+</head>
+<body>
+
+<div class="top"><div class="in">
+  <span><span class="dot"></span><b>智能电工照明 · 每日洞察</b> <span id="tbNow">第 001 期 · 2026-12-01</span></span>
+  <span style="display:flex;gap:8px"><button id="arcBtn" type="button" style="font:inherit;color:var(--ink2);background:none;border:1px solid var(--line2);border-radius:2px;padding:2px 8px;cursor:pointer">往期 · <span id="arcCount">1</span> 期</button><button onclick="window.print()" style="font:inherit;color:var(--green-d);background:none;border:1px solid var(--line2);border-radius:2px;padding:2px 8px;cursor:pointer">打印 / 导出 PDF</button></span>
+</div></div>
+
+<div class="wrap">
+
+<header>
+  <div class="kick">DAILY BRIEF · 智能电工照明</div>
+  <h1>智能电工照明 · 每日洞察</h1>
+  <div class="sub">墙开插座 / LED 灯 / 无主灯 / 生活电器 / 轨道插座 —— 装饰渠道大照明</div>
+  <div class="meta">
+    <span class="pill" id="mNo">第 001 期</span>
+    <span id="mDate">2026 年 12 月 1 日 · 星期二</span>
+    <span>5 个板块 · 18 条</span>
+    <span>生成 12-01 08:00 · 下一期 12-02 08:00</span>
+    <span id="mLead">今日主线：网售灯具从今天起被"清单化"监管</span>
+  </div>
+</header>
+
+<article class="edition is-current" data-no="001" data-date="2026-12-01" data-title="网售灯具清单化监管、DALI 需求响应实施">
+
+<!-- ================= 01 今日要闻 ================= -->
+<section id="s1">
+  <div class="sh"><span class="n">01</span><h2>今日要闻</h2><span class="en">Top</span></div>
+  <div class="note">今天真正生效、或今天开始改变动作的事。三条。</div>
+
+  <div class="it r">
+    <h3><span class="tag r">今天生效</span>《网络销售重点工业产品清单（2026 年版）》12-01 施行：灯具入清单，网店进入"证书核验"监管</h3>
+    <p>清单共 99 种产品，灯具列第二类（代码 1001）。灯具本来就要 3C，真正变的是<b>监管对象从"产品"扩到"网店"</b>：平台要核验证书、商家主体责任被压实，线上无证、套证链接会被批量下架。普通教室照明灯具、读写作业台灯还被单列进第三类（涉人身健康与财产安全），是重点中的重点。</p>
+    <p>配套的执法力度有数：今年 8 月总局认证有效性抽查通报 39 种 2483 批次，撤销 764 张 3C 证书，其中照明 28 家企业被撤证；灯具撤销的 79 张里，嵌入式灯具占 43 张——正是我们渠道里最常见的品类。</p>
+    <div class="do"><b>动作：</b>今天做两件事——①把线上在售链接的 3C 证书号逐个核对（型号对不上就是套证）；②给经销商发一页"12-01 起网售灯具核验要点"，顺带把自家证书清单备好。</div>
+    <div class="src">市场监管总局《网络销售重点工业产品清单（2026 年版）》 · 2026-12-01 施行；<a href="https://www.cali-light.com/news/1ef84421-fa59-4a16-94c6-2414ccb1f121">中国照明网 cali-light.com</a></div>
+  </div>
+
+  <div class="it b">
+    <h3><span class="tag b">今天生效</span>GB/T 30104.221-2026（DALI 需求响应·设备类型 20）实施：灯从"耗电终端"变成"可调负荷"</h3>
+    <p>2026-05-25 发布、今天实施。标准描述的是"通过削减用电高峰时段负荷、避免新增发电容量"的控制装置方法。对工程与商照的含义很直接：投标里"能不能调负荷"会成为一个技术分项，控制装置不支持就是减分项。</p>
+    <div class="do"><b>动作：</b>把在做的商照项目控制协议清单拉一遍，标出"不支持 DALI 需求响应"的型号，投标前替换或补说明。</div>
+    <div class="src"><a href="https://www.spc.org.cn/online/0f892600ac51a806a5963879912fd094.html">全国标准信息公共服务平台 spc.org.cn</a> · GB/T 30104.221-2026</div>
+  </div>
+
+  <div class="it">
+    <h3><span class="tag g">倒计时</span>GB/T 48494-2026《智能照明系统应用技术要求》2027-05-01 实施：验收从"单灯参数"改成"系统四项"</h3>
+    <p>10-30 发布，住建部主管、TC452 与照明标委会联合归口。文件覆盖系统架构、功能、性能、控制、安装、调适、<b>验收</b>、运行维护。过去验收看瓦数光效，往后要讲清调光、场景、联动、能效——还剩 5 个月准备。</p>
+    <div class="do"><b>动作：</b>无主灯与商照套装文档补四项可测数值（调光曲线、场景数量、联动协议、待机功耗），投标文件加一页"系统级验收"章节。</div>
+    <div class="src">全国标准信息公共服务平台 · 2026-10-30 发布</div>
+  </div>
+</section>
+
+<!-- ================= 02 五品类速览 ================= -->
+<section id="s2">
+  <div class="sh"><span class="n">02</span><h2>五品类速览</h2><span class="en">5 Categories</span></div>
+  <div class="note">墙开 · LED 灯 · 无主灯 · 生活电器 · 轨道插座。每条只写"今天有变化"或"今日无新增"，不凑数。</div>
+
+  <div class="cats">
+    <div class="cat">
+      <h4>墙开插座<span class="st">有变化</span></h4>
+      <p>零火智能开关在往"保留实体按键 + 手机语音双控"上收敛：公牛灵犀 S 系列 S01K02S（零火二位、超薄）主打的就是"底盒已留零线、又不想拆按键"的旧房改造场景。这说明智能墙开的增量不在新房的全屋智能，而在<b>换开关就能升级</b>的存量房。</p>
+      <div class="do"><b>动作：</b>门店话术加一句"底盒有零线就能换"，把改造门槛讲到最低；同时备一张"有没有零线"的自检图。</div>
+    </div>
+
+    <div class="cat">
+      <h4>LED 灯<span class="st">有变化</span></h4>
+      <p>线上监管收紧对 LED 通用照明的意义大于新品：嵌入式灯具是撤证重灾区（79 张里占 43 张）。吸顶灯的定价逻辑也在变——2026Q2 线上量只涨 5.7%、额涨 33.6%、均价 385 元（+26.5%），增量来自一级能效、全光谱、超薄三点，不是靠走量。</p>
+      <div class="do"><b>动作：</b>主推款参数卡只挂这三点并写具体值；撤掉"护眼"这类没有检测支撑的形容词。</div>
+    </div>
+
+    <div class="cat">
+      <h4>无主灯<span class="st">有变化</span></h4>
+      <p>趋势出现分叉：无主灯新房渗透率已到 16%（2022 年 8%），但同质化严重，业主反馈"像样板房"；花灯在回暖，"花灯 + 无主灯"融合成新方案——无主灯负责重点照明，花灯承担主照明与装饰。存量房改造渗透率只有 12%，是更大的池子。</p>
+      <div class="do"><b>动作：</b>方案册加一页"无主灯 + 一盏主灯"的混合版，给不接受全无主灯的客户一个台阶；存量房推"不吊顶"明装版。</div>
+    </div>
+
+    <div class="cat">
+      <h4>生活电器<span class="st">有变化</span></h4>
+      <p>浴霸在往"卫浴智能中枢"走：奥普升降热能环 Q360 T7-MAX 叠加升降出风专利、语音控制不设固定指令，双 11 上市后进入高端热销前列（累计销量 115 万台口径为公司披露）。箭牌在鸿蒙智选里做毫米波雷达浴霸——"风追人吹、人来灯亮"。竞争点已从"取暖功率"转到<b>传感与联动</b>。</p>
+      <div class="do"><b>动作：</b>浴霸陈列从"看功率"改成"看场景"（起夜、回南天、老人洗澡），并把"人来灯亮"做成可演示的动线。</div>
+    </div>
+
+    <div class="cat">
+      <h4>轨道插座<span class="st no">今日无新增</span></h4>
+      <p>没有当天的公开新闻。可用的存量判断：这条线正从"固定取电"向"模块化、可移动"升级，超薄与安全（机械封闭门）是技术壁垒，且已成出海尖刀品类。等有新品或价格变动再更新。</p>
+      <div class="do"><b>动作：</b>本月只做一件事——把"机械封闭门"的安全演示做进门店（手指伸不进、单极插入不通电）。</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= 03 竞品与渠道 ================= -->
+<section id="s3">
+  <div class="sh"><span class="n">03</span><h2>竞品与渠道</h2><span class="en">Competitors</span></div>
+  <div class="note">只收有日期、有动作、可核对的；纯观点与预测不进。</div>
+
+  <div class="it">
+    <h3><span class="tag g">渠道</span>三雄极光：把"全屋光健康"做成招商抓手，配套终端落地专项扶持</h3>
+    <p>展期同步启动"全屋光健康合伙人"招商峰会，面向全国经销商，把 35 年健康照明体系转成渠道差异化，并给终端落地专项扶持。这是"用一个概念换一批经销商"的典型打法。</p>
+    <div class="do"><b>对我们的意味：</b>它抢的是认同"健康照明"叙事的经销商。我们的应对不是造新概念，而是把"可验收"讲透——同一句话，我们能出检测报告。</div>
+    <div class="src"><a href="http://www.gzdsweekly.net/nd.jsp?fromColId=107&amp;id=5877">古镇灯饰传媒 gzdsweekly.net</a> · 2026-06-22</div>
+  </div>
+
+  <div class="it">
+    <h3><span class="tag g">渠道</span>雷士照明：延续"千万量级"经销商赋能，重金培育市级与省级渠道</h3>
+    <p>2025 年启动的赋能计划延续至今，重点在市级、省级大商的培育，配合县域网点密度打法。它在县域建材市场与工程集采上的份额摩擦最直接。</p>
+    <div class="do"><b>对我们的意味：</b>盯两件事——它给大商的返利结构、它在我们重点县域的出样政策。</div>
+    <div class="src"><a href="http://m.fangchan.com/news/3/2026-03-27/7443219352020914866.html">中房优采 fangchan.com</a> · 2026-03-27</div>
+  </div>
+
+  <div class="it b">
+    <h3><span class="tag b">产品</span>公牛：轨道插座已建成"超薄 + 机械封闭门"平台，并率先完成全球化布局</h3>
+    <p>公司经营评述口径：轨道插座坚持超薄安全与智能化双轮驱动，搭建行业首个搭载机械封闭门的超薄平台，作为战略性尖刀产品出海。这是自家牌面，写进本页是为了给渠道一个可讲的技术点。</p>
+    <div class="do"><b>对我们的意味：</b>对经销商讲"安全"要有实物演示，不要只讲参数；对外销客户讲"平台化"比讲单品更有说服力。</div>
+    <div class="src"><a href="https://emweb.securities.eastmoney.com/BusinessAnalysis/Index?code=sh603195">公牛集团经营评述（东方财富）</a> · 2026</div>
+  </div>
+
+  <table>
+    <thead><tr><th style="width:104px">企业</th><th>可核对数字</th><th style="width:30%">在哪儿撞</th></tr></thead>
+    <tbody>
+      <tr><td>欧普<br><i>603515</i></td><td>前三季营收 49.45 亿元（+0.76%）；26Q3 净利 0.943 亿元（−54.59%）<i>2026 三季报</i></td><td>整装与设计师渠道的"光环境方案"</td></tr>
+      <tr><td>雷士<br><i>2222.HK</i></td><td>销售收入 2.229 亿美元（−5.8%）<i>2025 年报 · 仅作趋势</i></td><td>县域建材市场、工程集采</td></tr>
+      <tr><td>三雄极光<br><i>300625</i></td><td>2025 年营收 27.09 亿元；2026 三季报 12.25 亿元<i>口径不同，只看方向</i></td><td>整装"专供 + 套餐入口"</td></tr>
+      <tr class="base"><td>公牛装饰渠道<i>我方基线</i></td><td>前三季营收 122.09 亿元、归母净利 28.31 亿元；26Q3 −5.32%<i>2026 三季报</i></td><td>份额在提、增速转负：靠方案单价撑住</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ================= 04 价格与新品 ================= -->
+<section id="s4">
+  <div class="sh"><span class="n">04</span><h2>价格与新品</h2><span class="en">Price &amp; New</span></div>
+  <div class="note">只写带具体数字、能改定价或陈列的。</div>
+
+  <div class="it">
+    <h3><span class="tag a">成本</span>LED 全链涨价未止：近百家企业联动、部分品类年内 3–4 轮、幅度 3%–30%，诱因是 AI 挤占 PCB/IC 产能</h3>
+    <p>涨价从上游传导到终端有 1–2 个季度滞后，而零售价被大促压着涨不上去，中间这层价差先压到经销商与工程商身上。年底备货是分水岭。</p>
+    <div class="do"><b>动作：</b>锁一批模组价 + 备第二供应商（Q1 前）；把各品牌的涨价函按品牌归档，谈判时一张纸比一句话有用。</div>
+    <div class="src">国研网《LED 显示产业链重塑》 · 2026</div>
+  </div>
+
+  <div class="it">
+    <h3><span class="tag a">结构</span>吸顶灯：量 +5.7%、额 +33.6%、均价 385 元（+26.5%）——钱是"卖贵"卖出来的</h3>
+    <p>同口径下三根支柱就是一级能效、全光谱、超薄。这不是"消费升级"的大词，而是一个可复制的定价结构：<b>同样的量，把单价抬 26.5%</b>。</p>
+    <div class="do"><b>动作：</b>主推款只挂这三点，参数卡写具体值（光效 lm/W、显色 Ra、厚度 mm），其余卖点全部撤下。</div>
+    <div class="src">奥维云网 AVC 吸顶灯线上监测 · 2026Q2</div>
+  </div>
+
+  <div class="it">
+    <h3><span class="tag a">高端</span>浴霸新品往"传感 + 语音"堆料：奥普 Q360 T7-MAX（升降出风 + 语音）、箭牌毫米波雷达浴霸</h3>
+    <p>奥普新品双 11 上市即进高端热销前列（累计销量 115 万台为公司披露口径）；箭牌在鸿蒙智选生态里用毫米波雷达做"风追人吹、人来灯亮"。高端浴霸的加价点正在从"功率"变成"传感器"。</p>
+    <div class="do"><b>动作：</b>把高端款的演示脚本改成三幕：进浴室灯亮 → 有人时风跟人 → 无人自动降档；用体验代替参数。</div>
+    <div class="src"><a href="http://www.news.cn/jiaju/20261125/bbb0e7dcffef4a9084d67976e1497cf8/c.html">新华网家居</a> · 2026-11-25；<a href="https://www.jiemian.com/article/15140215.html">界面新闻（箭牌 × 鸿蒙智选）</a> · 2026-09-25</div>
+  </div>
+</section>
+
+<!-- ================= 05 政策认证雷达 ================= -->
+<section id="s5">
+  <div class="sh"><span class="n">05</span><h2>政策认证雷达</h2><span class="en">Policy Radar</span></div>
+  <div class="note">有则更新，无则不写。按生效时间倒排。</div>
+
+  <ul class="radar">
+    <li>
+      <div class="d">12-01<i data-days="2026-12-01">—</i></div>
+      <div>
+        <h4>网售重点工业产品清单（2026 年版）<span class="lv now">已生效</span></h4>
+        <p>灯具入第二类（1001），教室灯与读写台灯列第三类；平台核验证书、商家压实责任，线上无证与套证链接面临下架。8 月抽查已撤 764 张 3C 证书、照明 28 家企业被撤证。</p>
+      </div>
+    </li>
+    <li>
+      <div class="d">12-01<i data-days="2026-12-01">—</i></div>
+      <div>
+        <h4>GB/T 30104.221-2026 DALI 需求响应<span class="lv now">已生效</span></h4>
+        <p>控制装置需支持需求响应（设备类型 20）；商照、园区、市政亮化投标将新增"可调负荷"技术分项。</p>
+      </div>
+    </li>
+    <li>
+      <div class="d">12-31<i data-days="2026-12-31">—</i></div>
+      <div>
+        <h4>地方自主品类补贴窗口（以宁波为例）<span class="lv soon">到期</span></h4>
+        <p>执行至 2026-12-31，且明确不得与同类型补贴叠加。跨年备货与压单要在这个窗口内算清"哪张补贴更划算"。</p>
+      </div>
+    </li>
+    <li>
+      <div class="d">2027-05-01<i data-days="2027-05-01">—</i></div>
+      <div>
+        <h4>GB/T 48494-2026 智能照明系统应用技术要求<span class="lv far">5 个月后</span></h4>
+        <p>验收从单灯参数转向系统四项（调光、场景、联动、能效）；工程与整装项目的方案文档需要重写一版。</p>
+      </div>
+    </li>
+  </ul>
+
+  <div class="cut"><b>本期删掉的：</b>售后四项国标（只有行业媒体口径、无正式文号）、"适老化千亿市场"预测（无来源可核）、出口总额（宏观，不改任何动作）。等有正式文件或能落到动作再进正文。</div>
+</section>
+
+</article>
+
+<footer>
+  <b>口径：</b>官方公告、标准委与市场监管通告为准；券商与机构数（奥维、中泰、银河等）属研究口径，只看方向；行业媒体稿只作线索，标注日期便于回溯。
+  <br><b>范围：</b>"智能电工照明"＝公牛三大板块口径中的照明电工（墙开插座、LED 照明、无主灯、浴霸、断路器、智能门锁、晾衣机、生活电器等）；本页只写与装饰渠道大照明相关的部分。
+  <br><b>用法：</b>单文件、无外部依赖，双击打开；Ctrl/Cmd + P 出 A4（约 5 页）。每期只保留"有变化"的条目，无新增写"今日无新增"。
+</footer>
+
+</div>
+<script>
+(function(){
+  var today = new Date(); today.setHours(0,0,0,0);
+  document.querySelectorAll('[data-days]').forEach(function(el){
+    var d = new Date(el.getAttribute('data-days') + 'T00:00:00');
+    var n = Math.round((d - today) / 86400000);
+    el.textContent = n > 0 ? ('还剩 ' + n + ' 天') : (n === 0 ? '今天' : ('已生效 ' + (-n) + ' 天'));
+    if(n <= 7){ el.style.color = '#B4472E'; el.style.fontWeight = '700'; }
+  });
+})();
+</script>
+<div id="arcPanel" hidden style="position:fixed;inset:0;z-index:60;background:rgba(20,24,28,.32);display:none">
+  <div style="max-width:520px;margin:11vh auto 0;background:#fff;border:1px solid var(--line2);box-shadow:0 18px 50px rgba(0,0,0,.18)">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)">
+      <b style="font-size:13px">往期</b>
+      <button id="arcClose" type="button" style="background:none;border:0;font-size:18px;line-height:1;color:var(--muted);cursor:pointer">×</button>
+    </div>
+    <div id="arcList" style="max-height:56vh;overflow:auto"></div>
+    <div style="padding:10px 16px;border-top:1px solid var(--line);font-size:11px;color:var(--muted);line-height:1.7">
+      每期都存在这一个文件里，点任意一期即可切换；刷新回到最新一期。打印只打当前这一期。
+    </div>
+  </div>
+</div>
+<style>
+  .edition:not(.is-current){display:none}
+  #arcList .row{display:grid;grid-template-columns:56px 92px 1fr;gap:10px;align-items:baseline;padding:10px 16px;border-bottom:1px solid var(--line);cursor:pointer}
+  #arcList .row:hover{background:#FAFAF8}
+  #arcList .row.cur{background:var(--green-t)}
+  #arcList .no{font-weight:700;color:var(--green);font-size:11.5px}
+  #arcList .dt{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+  #arcList .ti{font-size:12.5px;color:var(--ink)}
+</style>
+<script>
+(function(){
+  var arts = Array.prototype.slice.call(document.querySelectorAll('.edition'));
+  var list = document.getElementById('arcList');
+  var panel = document.getElementById('arcPanel');
+  var btn = document.getElementById('arcBtn');
+  document.getElementById('arcCount').textContent = arts.length;
+
+  arts.forEach(function(a, i){
+    var row = document.createElement('div');
+    row.className = 'row' + (a.classList.contains('is-current') ? ' cur' : '');
+    row.innerHTML = '<span class="no">第 ' + a.dataset.no + ' 期</span>' +
+                    '<span class="dt">' + a.dataset.date + '</span>' +
+                    '<span class="ti">' + (a.dataset.title || '') + '</span>';
+    row.addEventListener('click', function(){
+      arts.forEach(function(x){ x.classList.remove('is-current'); });
+      a.classList.add('is-current');
+      document.querySelectorAll('#arcList .row').forEach(function(r){ r.classList.remove('cur'); });
+      row.classList.add('cur');
+      panel.hidden = true; panel.style.display = 'none';
+      window.scrollTo({top:0, behavior:'smooth'});
+      document.title = a.dataset.date + ' · 智能电工照明 每日洞察';
+      var no = document.getElementById('mNo'), dt = document.getElementById('mDate'), ld = document.getElementById('mLead');
+      if (no) no.textContent = '第 ' + a.dataset.no + ' 期';
+      if (dt) { var p = a.dataset.date.split('-'); dt.textContent = (+p[0]) + ' 年 ' + (+p[1]) + ' 月 ' + (+p[2]) + ' 日'; }
+      var tb = document.getElementById('tbNow'); if (tb) tb.textContent = '第 ' + a.dataset.no + ' 期 · ' + a.dataset.date;
+      if (ld) ld.textContent = a.dataset.title ? ('今日主线：' + a.dataset.title) : ld.textContent;
+    });
+    list.appendChild(row);
+  });
+
+  function open(){ panel.hidden = false; panel.style.display = 'block'; }
+  function close(){ panel.hidden = true; panel.style.display = 'none'; }
+  btn.addEventListener('click', open);
+  document.getElementById('arcClose').addEventListener('click', close);
+  panel.addEventListener('click', function(e){ if(e.target === panel) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') close(); });
+})();
+</script>
+</body>
+</html>

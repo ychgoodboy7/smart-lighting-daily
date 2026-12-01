@@ -51,7 +51,8 @@
   .tag.b{background:var(--blue-t);color:var(--blue)}
   .tag.r{background:var(--red-t);color:var(--red)}
   .tag.a{background:var(--amber-t);color:var(--amber)}
-  .do{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line2);font-size:12.5px;color:var(--ink)}
+  .do{margin-top:9px;padding:8px 11px 8px 11px;border-left:2px solid var(--green);background:#F6FAF6;font-size:12.5px;line-height:1.78;color:var(--ink2)}
+  .do b{color:var(--green-d);font-weight:700}
   .do b{color:var(--green-d)}
   .src{margin-top:6px;font-size:11px;color:var(--muted)}
 
@@ -95,6 +96,18 @@
     .radar li{grid-template-columns:1fr;gap:3px}
     .top .in{padding:8px 14px}
   }
+  .it:first-of-type h3{font-size:14.8px;line-height:1.5}
+  body{font-variant-numeric:tabular-nums}
+  .cat .st i{display:inline-block;width:5px;height:5px;border-radius:50%;background:currentColor;margin-right:5px;vertical-align:2px}
+  .cat .st.none,.cat .st.no{color:var(--muted)}
+  .crow .cnm{border-left:2px solid var(--green);padding-left:10px}
+  .radar .d i{font-style:normal;font-size:10.5px;color:var(--muted);display:block;margin-top:2px}
+  .radar .d i.hot{color:var(--red);font-weight:700}
+  .radar li{border-left:2px solid var(--line);padding-left:12px}
+  .radar .lv.now{background:var(--green-t);color:var(--green-d)}
+  #mLead{display:block;margin-top:8px;padding-left:10px;border-left:3px solid var(--green);font-size:13px;font-weight:700;color:var(--ink)}
+  table tbody td:last-child{background:#FAFAF8}
+  .crow .cnm{border-left-color:var(--green)}
   @media print{
     @page{size:A4;margin:12mm 11mm}
     body{font-size:9.2pt;line-height:1.65}
@@ -108,6 +121,7 @@
     .it,.cat,table,.radar li{break-inside:avoid}
     a{color:inherit;border:0}
     .it{background:#FAFAF8}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   }
 </style>
 </head>
@@ -141,23 +155,23 @@
   
   <div class="it r">
     <h3><span class="tag r">今天生效</span>《网络销售重点工业产品清单（2026 年版）》12-01 施行：灯具入清单，网店进入"证书核验"监管</h3>
-    <p>清单共 99 种产品，灯具列第二类（代码 1001）。灯具本来就要 3C，真正变的是<b>监管对象从"产品"扩到"网店"</b>：平台要核验证书、商家主体责任被压实，线上无证、套证链接会被批量下架。普通教室照明灯具、读写作业台灯还被单列进第三类（涉人身健康与财产安全），是重点中的重点。</p>
-    <p>配套的执法力度有数：今年 8 月总局认证有效性抽查通报 39 种 2483 批次，撤销 764 张 3C 证书，其中照明 28 家企业被撤证；灯具撤销的 79 张里，嵌入式灯具占 43 张——正是我们渠道里最常见的品类。</p>
-    <div class="do"><b>洞察：</b>监管对象从"产品有没有证"移到"店铺有没有核"——被查的是线上链接和平台页面，不是工厂成品。责任被重新分给平台和卖家，工厂的合规成本没变，但渠道的清库存压力会先到。</div>
+    <p>清单共 <b>99 种</b>产品，灯具列第二类（代码 <b>1001</b>）。灯具本来就要 3C，真正变的是<b>监管对象从"产品"扩到"网店"</b>：平台要核验证书、商家主体责任被压实，线上无证、套证链接会被批量下架。普通教室照明灯具、读写作业台灯还被单列进第三类（涉人身健康与财产安全），是重点中的重点。</p>
+    <p>配套的执法力度有数：今年 8 月总局认证有效性抽查通报 39 种 2483 批次，撤销 <b>764 张 3C 证书</b>，其中照明 <b>28 家企业</b>被撤证；灯具撤销的 79 张里，嵌入式灯具占 <b>43 张</b>——正是我们渠道里最常见的品类。</p>
+    <div class="do"><b>洞察：</b><strong>监管对象从"产品有没有证"移到"店铺有没有核"——被查的是线上链接和平台页面，不是工厂成品。</strong>责任被重新分给平台和卖家，工厂的合规成本没变，但渠道的清库存压力会先到。</div>
     <div class="src">市场监管总局《网络销售重点工业产品清单（2026 年版）》 · 2026-12-01 施行；<a href="https://www.cali-light.com/news/1ef84421-fa59-4a16-94c6-2414ccb1f121">中国照明网 cali-light.com</a></div>
   </div>
 
   <div class="it b">
     <h3><span class="tag b">今天生效</span>GB/T 30104.221-2026（DALI 需求响应·设备类型 20）实施：灯从"耗电终端"变成"可调负荷"</h3>
     <p>2026-05-25 发布、今天实施。标准描述的是"通过削减用电高峰时段负荷、避免新增发电容量"的控制装置方法。对工程与商照的含义很直接：投标里"能不能调负荷"会成为一个技术分项，控制装置不支持就是减分项。</p>
-    <div class="do"><b>洞察：</b>照明在工程语境里第一次被当成"可调负荷资产"，而不是耗电设备。但存量合同改不动，真正的分水岭是新签项目的招标文件里有没有"需求响应 / 设备类型 20"——有，甲方就按新国标打分；没有，它只是技术储备。</div>
+    <div class="do"><b>洞察：</b><strong>照明在工程语境里第一次被当成"可调负荷资产"，而不是耗电设备。</strong>但存量合同改不动，真正的分水岭是新签项目的招标文件里有没有"需求响应 / 设备类型 20"——有，甲方就按新国标打分；没有，它只是技术储备。</div>
     <div class="src"><a href="https://www.spc.org.cn/online/0f892600ac51a806a5963879912fd094.html">全国标准信息公共服务平台 spc.org.cn</a> · GB/T 30104.221-2026</div>
   </div>
 
   <div class="it">
     <h3><span class="tag g">倒计时</span>GB/T 48494-2026《智能照明系统应用技术要求》2027-05-01 实施：验收从"单灯参数"改成"系统四项"</h3>
-    <p>10-30 发布，住建部主管、TC452 与照明标委会联合归口。文件覆盖系统架构、功能、性能、控制、安装、调适、<b>验收</b>、运行维护。过去验收看瓦数光效，往后要讲清调光、场景、联动、能效——还剩 5 个月准备。</p>
-    <div class="do"><b>洞察：</b>五个月后卡住项目的不是产品参数，而是验收时由谁出数。调光曲线、场景数量、联动协议、待机功耗四项，谁先给出可测值，谁在验收桌上就有话语权——这本质是验收权的转移。</div>
+    <p>10-30 发布，住建部主管、TC452 与照明标委会联合归口。文件覆盖系统架构、功能、性能、控制、安装、调适、<b>验收</b>、运行维护。过去验收看瓦数光效，往后要讲清<b>调光、场景、联动、能效</b>——还剩 <b>5 个月</b>准备。</p>
+    <div class="do"><b>洞察：</b><strong>五个月后卡住项目的不是产品参数，而是验收时由谁出数。</strong>调光曲线、场景数量、联动协议、待机功耗四项，谁先给出可测值，谁在验收桌上就有话语权——这本质是验收权的转移。</div>
     <div class="src">全国标准信息公共服务平台 · 2026-10-30 发布</div>
   </div>
 </section>
@@ -168,27 +182,27 @@
   
   <div class="cats">
     <div class="cat">
-      <h4>墙开插座<span class="st">有变化</span></h4>
+      <h4>墙开插座<span class="st"><i></i>有变化</span></h4>
       <p>零火智能开关在往"保留实体按键 + 手机语音双控"上收敛：公牛灵犀 S 系列 S01K02S（零火二位、超薄）主打的就是"底盒已留零线、又不想拆按键"的旧房改造场景。这说明智能墙开的增量不在新房的全屋智能，而在<b>换开关就能升级</b>的存量房。</p>
           </div>
 
     <div class="cat">
-      <h4>LED 灯<span class="st">有变化</span></h4>
-      <p>线上监管收紧对 LED 通用照明的意义大于新品：嵌入式灯具是撤证重灾区（79 张里占 43 张）。吸顶灯的定价逻辑也在变——2026Q2 线上量只涨 5.7%、额涨 33.6%、均价 385 元（+26.5%），增量来自一级能效、全光谱、超薄三点，不是靠走量。</p>
+      <h4>LED 灯<span class="st"><i></i>有变化</span></h4>
+      <p>线上监管收紧对 LED 通用照明的意义大于新品：嵌入式灯具是撤证重灾区（79 张里占 <b>43 张</b>）。吸顶灯的定价逻辑也在变——2026Q2 线上量只涨 <b>5.7%</b>、额涨 <b>33.6%</b>、均价 <b>385 元</b>（<b>+26.5%</b>），增量来自一级能效、全光谱、超薄三点，不是靠走量。</p>
           </div>
 
     <div class="cat">
-      <h4>无主灯<span class="st">有变化</span></h4>
-      <p>趋势出现分叉：无主灯新房渗透率已到 16%（2022 年 8%），但同质化严重，业主反馈"像样板房"；花灯在回暖，"花灯 + 无主灯"融合成新方案——无主灯负责重点照明，花灯承担主照明与装饰。存量房改造渗透率只有 12%，是更大的池子。</p>
+      <h4>无主灯<span class="st"><i></i>有变化</span></h4>
+      <p>趋势出现分叉：无主灯新房渗透率已到 <b>16%</b>（2022 年 <b>8%</b>），但同质化严重，业主反馈"像样板房"；花灯在回暖，"花灯 + 无主灯"融合成新方案——无主灯负责重点照明，花灯承担主照明与装饰。存量房改造渗透率只有 <b>12%</b>，是更大的池子。</p>
           </div>
 
     <div class="cat">
-      <h4>生活电器<span class="st">有变化</span></h4>
-      <p>浴霸在往"卫浴智能中枢"走：奥普升降热能环 Q360 T7-MAX 叠加升降出风专利、语音控制不设固定指令，双 11 上市后进入高端热销前列（累计销量 115 万台口径为公司披露）。箭牌在鸿蒙智选里做毫米波雷达浴霸——"风追人吹、人来灯亮"。竞争点已从"取暖功率"转到<b>传感与联动</b>。</p>
+      <h4>生活电器<span class="st"><i></i>有变化</span></h4>
+      <p>浴霸在往"卫浴智能中枢"走：奥普升降热能环 Q360 T7-MAX 叠加升降出风专利、语音控制不设固定指令，双 11 上市后进入高端热销前列（累计销量 <b>115 万台</b>口径为公司披露）。箭牌在鸿蒙智选里做毫米波雷达浴霸——"风追人吹、人来灯亮"。竞争点已从"取暖功率"转到<b>传感与联动</b>。</p>
           </div>
 
     <div class="cat">
-      <h4>轨道插座<span class="st no">今日无新增</span></h4>
+      <h4>轨道插座<span class="st none"><i></i>今日无新增</span></h4>
       <p>没有当天的公开新闻。可用的存量判断：这条线正从"固定取电"向"模块化、可移动"升级，超薄与安全（机械封闭门）是技术壁垒，且已成出海尖刀品类。等有新品或价格变动再更新。</p>
           </div>
   </div>
@@ -203,7 +217,7 @@
     <div>
       <p><b>对手：</b>欧普、雷士、三雄今日均无公开动作；小米/华为的生态开关仍停在"接入"层，没有单独的价格动作。</p>
       <p><b>价格 / 新品：</b>公牛灵犀 S01K02S 零火二位（保留按键 + 手机语音双控），把"底盒有零线就能换"做成卖点。</p>
-      <div class="do"><b>洞察：</b>五品类里对手动作最少的一条，份额稳定恰恰因为它不是热点。真正的变量是小米/华为会不会把生态开关单独立项、用价格切存量房——一旦开始，最先流失的是"只换开关"那批客户。</div>
+      <div class="do"><b>洞察：</b><strong>五品类里对手动作最少的一条，份额稳定恰恰因为它不是热点。</strong>真正的变量是小米/华为会不会把生态开关单独立项、用价格切存量房——一旦开始，最先流失的是"只换开关"那批客户。</div>
       <div class="src">公牛产品口径 2026；<a href="https://emweb.securities.eastmoney.com/BusinessAnalysis/Index?code=sh603195">东方财富 · 经营评述</a> 2026</div>
     </div>
   </div>
@@ -212,8 +226,8 @@
     <div class="cnm">LED 灯</div>
     <div>
       <p><b>对手：</b>三雄极光以"全屋光健康合伙人"招商，抢的是认同健康叙事的经销商；雷士照明把赋能继续压在市县大商（返利结构 + 重点县域出样政策）。</p>
-      <p><b>价格 / 新品：</b>LED 全链涨价 3%–30%、部分品类年内 3–4 轮（诱因含 AI 挤占 PCB/IC 产能）；吸顶灯量 +5.7% 而均价 385 元（+26.5%）。</p>
-      <div class="do"><b>洞察：</b>涨价能在终端立住，靠的是能效、全光谱、超薄这三个可测理由，不是"消费升级"；但产业链价差有 1–2 个季度滞后，最终压在经销商与工程商身上——锁价是现金流安排，不是采购技巧。</div>
+      <p><b>价格 / 新品：</b>LED 全链涨价 3%–30%、部分品类年内 3–4 轮（诱因含 AI 挤占 PCB/IC 产能）；吸顶灯量 +<b>5.7%</b> 而均价 <b>385 元</b>（<b>+26.5%</b>）。</p>
+      <div class="do"><b>洞察：</b><strong>涨价能在终端立住，靠的是能效、全光谱、超薄这三个可测理由，不是"消费升级"；但产业链价差有 1–2 个季度滞后，最终压在经销商与工程商身上——锁价是现金流安排，不是采购技巧。</strong></div>
       <div class="src"><a href="http://www.gzdsweekly.net/nd.jsp?fromColId=107&amp;id=5877">古镇灯饰传媒</a> 2026-06-22；<a href="http://m.fangchan.com/news/3/2026-03-27/7443219352020914866.html">中房优采</a> 2026-03-27；国研网 2026；奥维云网 AVC 2026Q2</div>
     </div>
   </div>
@@ -223,7 +237,7 @@
     <div>
       <p><b>对手：</b>欧普联手武汉大学在香港秋灯展发布"SDL 淡彩光情绪图谱"，把卖点从亮度推到情绪；沐光靠门店与旗舰店守住体验入口（自家牌面，不计入对手）。</p>
       <p><b>价格 / 新品：</b>价格带没动（100㎡ 客单约 1 万元），动的是话术——从"划算"变成"光环境"。</p>
-      <div class="do"><b>洞察：</b>这一格的竞争已从参数转到解释力：谁的词更可信，谁先拿到整装的方案位。谁把"情绪 / 健康"变成可测指标（照度、显色、频闪、节律），谁才能加价；停在形容词的一方只能比价。</div>
+      <div class="do"><b>洞察：</b><strong>这一格的竞争已从参数转到解释力：谁的词更可信，谁先拿到整装的方案位。</strong>谁把"情绪 / 健康"变成可测指标（照度、显色、频闪、节律），谁才能加价；停在形容词的一方只能比价。</div>
       <div class="src"><a href="http://www.gzdsweekly.net/">古镇灯饰传媒</a> 2026-10-27；<a href="https://www.guolianminan.com/">国联民生证券</a> 2026-11-01</div>
     </div>
   </div>
@@ -231,9 +245,9 @@
   <div class="crow">
     <div class="cnm">生活电器</div>
     <div>
-      <p><b>对手：</b>箭牌在鸿蒙智选生态里用毫米波雷达做"风追人吹、人来灯亮"；奥普 Q360 T7-MAX 双 11 上市即进高端热销前列（累计 115 万台为公司披露口径）。</p>
+      <p><b>对手：</b>箭牌在鸿蒙智选生态里用毫米波雷达做"风追人吹、人来灯亮"；奥普 Q360 T7-MAX 双 11 上市即进高端热销前列（累计 <b>115 万台</b>为公司披露口径）。</p>
       <p><b>价格 / 新品：</b>高端浴霸的加价点从"功率"迁到"传感器 + 语音"。</p>
-      <div class="do"><b>洞察：</b>浴霸的竞争点正从功率迁到传感器——客人的第一句会从"多少瓦"变成"它怎么知道有人"。讲解顺序因此要倒过来：先演感知，再讲功率；反过来讲，溢价讲不出来。</div>
+      <div class="do"><b>洞察：</b><strong>浴霸的竞争点正从功率迁到传感器——客人的第一句会从"多少瓦"变成"它怎么知道有人"。</strong>讲解顺序因此要倒过来：先演感知，再讲功率；反过来讲，溢价讲不出来。</div>
       <div class="src"><a href="http://www.news.cn/jiaju/20261125/bbb0e7dcffef4a9084d67976e1497cf8/c.html">新华网家居</a> 2026-11-25；<a href="https://www.jiemian.com/article/15140215.html">界面新闻（箭牌 × 鸿蒙智选）</a> 2026-09-25</div>
     </div>
   </div>
@@ -243,7 +257,7 @@
     <div>
       <p><b>对手：</b>对手端本月无公开动作；公司侧以"超薄 + 机械封闭门"平台对海外讲（公司口径，不计入对手）。</p>
       <p><b>价格 / 新品：</b>本月无新品、无调价。<span style="color:var(--muted)">（待补）</span></p>
-      <div class="do"><b>洞察：</b>这条线的壁垒是安全件（手指伸不进、单极插入不通电），只能当场演示，参数和话术都替代不了——这也是它最难被线上比价的原因。一旦对手把"封闭门"做成可拆展示件，差异就从产品变成陈列。</div>
+      <div class="do"><b>洞察：</b><strong>这条线的壁垒是安全件（手指伸不进、单极插入不通电），只能当场演示，参数和话术都替代不了——这也是它最难被线上比价的原因。</strong>一旦对手把"封闭门"做成可拆展示件，差异就从产品变成陈列。</div>
       <div class="src"><a href="https://emweb.securities.eastmoney.com/BusinessAnalysis/Index?code=sh603195">公牛集团经营评述（东方财富）</a> 2026</div>
     </div>
   </div>
@@ -268,7 +282,7 @@
       <div class="d">12-01<i data-days="2026-12-01">—</i></div>
       <div>
         <h4>网售重点工业产品清单（2026 年版）<span class="lv now">已生效</span></h4>
-        <p>灯具入第二类（1001），教室灯与读写台灯列第三类；平台核验证书、商家压实责任，线上无证与套证链接面临下架。8 月抽查已撤 764 张 3C 证书、照明 28 家企业被撤证。</p>
+        <p>灯具入第二类（<b>1001</b>），教室灯与读写台灯列第三类；平台核验证书、商家压实责任，线上无证与套证链接面临下架。8 月抽查已撤 <b>764 张 3C 证书</b>、照明 <b>28 家企业</b>被撤证。</p>
       </div>
     </li>
     <li>
@@ -288,8 +302,8 @@
     <li>
       <div class="d">2027-05-01<i data-days="2027-05-01">—</i></div>
       <div>
-        <h4>GB/T 48494-2026 智能照明系统应用技术要求<span class="lv far">5 个月后</span></h4>
-        <p>验收从单灯参数转向系统四项（调光、场景、联动、能效）；工程与整装项目的方案文档需要重写一版。</p>
+        <h4>GB/T 48494-2026 智能照明系统应用技术要求<span class="lv far"><b>5 个月</b>后</span></h4>
+        <p>验收从单灯参数转向系统四项（<b>调光、场景、联动、能效</b>）；工程与整装项目的方案文档需要重写一版。</p>
       </div>
     </li>
   </ul>

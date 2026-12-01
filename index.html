@@ -112,6 +112,13 @@
   .radar .d i.hot{color:var(--red);font-weight:700}
   .radar li{border-left:2px solid var(--line);padding-left:12px}
   .radar .lv.now{background:var(--green-t);color:var(--green-d)}
+  .wire{display:flex;align-items:baseline;justify-content:space-between;margin:30px 0 2px;padding-top:9px;border-top:2px solid var(--ink)}
+  .wire b{font:700 14px/1.4 var(--sans)}
+  .wire span{font-size:10px;letter-spacing:.14em;color:var(--muted);text-transform:uppercase}
+  .news{display:grid;grid-template-columns:80px 1fr;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+  .news .nd{font-size:11.5px;color:var(--muted);font-variant-numeric:tabular-nums}
+  .news p{margin:0;font-size:12.5px;line-height:1.75}
+  .news .ns{color:var(--muted);font-size:11px;margin-left:4px}
   .me{color:var(--green-d);font-weight:600}
   #mLead{display:block;margin-top:8px;padding-left:10px;border-left:3px solid var(--green);font-size:13px;font-weight:700;color:var(--ink)}
   table tbody td:last-child{background:#FAFAF8}
@@ -149,7 +156,7 @@
   <div class="meta">
     <span class="pill" id="mNo">第 001 期</span>
     <span id="mDate">2026 年 12 月 1 日 · 星期二</span>
-    <span>3 个板块 · 13 条</span>
+    <span>3 个板块 · 17 条</span>
     <span>生成 12-01 08:00 · 下一期 12-01 20:00</span>
     <span id="mLead">今日主线：网售灯具从今天起被"清单化"监管</span>
   </div>
@@ -233,17 +240,15 @@
     </div>
   </div>
 
-  <table>
-    <thead><tr><th style="width:104px">企业</th><th>可核对数字</th><th style="width:30%">在哪儿撞</th></tr></thead>
-    <tbody>
-      <tr><td>欧普<br><i>603515</i></td><td>前三季营收 49.45 亿元（+0.76%）；26Q3 净利 0.943 亿元（−54.59%）<i>2026 三季报</i></td><td>整装与设计师渠道的"光环境方案"</td></tr>
-      <tr><td>雷士<br><i>2222.HK</i></td><td>销售收入 2.229 亿美元（−5.8%）<i>2025 年报 · 仅作趋势</i></td><td>县域建材市场、工程集采</td></tr>
-      <tr><td>三雄极光<br><i>300625</i></td><td>2025 年营收 27.09 亿元；2026 三季报 12.25 亿元<i>口径不同，只看方向</i></td><td>整装"专供 + 套餐入口"</td></tr>
-      <tr class="base"><td>公牛装饰渠道<i>我方基线</i></td><td>前三季营收 122.09 亿元、归母净利 28.31 亿元；26Q3 −5.32%<i>2026 三季报</i></td><td>份额在提、增速转负：靠方案单价撑住</td></tr>
-    </tbody>
-  </table>
-</section>
+  <div class="wire"><b>行业动态</b><span>INDUSTRY WIRE · 近 30 天</span></div>
 
+  <div class="news"><div class="nd">11-21</div><p>天猫"双 11"家装全周期榜发了 <b>9 张</b>细分榜，无主灯独立成榜，雷士与欧普争第一——平台把它当独立决策品类，说明消费者已经单独搜它、而不是搜"灯具"。<span class="ns">古镇灯饰传媒</span></p></div>
+
+  <div class="news"><div class="nd">11-17</div><p>第四届中国照明科学技术大会在东莞开幕：LED 无粉照明、超高层泛光、华为"园区建筑智联一体机"同场——议题把灯具定位成"带光输出的智能终端"，而不是灯具本身。<span class="ns">大会公开议程</span></p></div>
+
+  <div class="news"><div class="nd">11-05</div><p>佛山照明在互动平台称，AI 跌倒监测灯具已落地多个养老院与居家养老项目，"光小明"智能体仍在推广期未商业化——适老场景进到交付，但还没到能算收入的时候。<span class="ns">证券时报网</span></p></div>
+
+  <div class="news"><div class="nd">11-04</div><p>Penguin Solutions 公告把 Cree LED 出售给 Transom Capital；同期首尔伟傲世量产无稀土白光 LED——上游品牌与材料同时在换手，采购的议价窗口跟着变。<span class="ns">TrendForce 集邦 / 公司公告</span></p></div>
 <!-- ================= 03 政策认证雷达 ================= -->
 <section id="s3">
   <div class="sh"><span class="n">03</span><h2>政策认证雷达</h2><span class="en">Policy Radar</span></div>

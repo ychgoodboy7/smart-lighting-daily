@@ -1310,7 +1310,7 @@
       </section>
     </article>
 
-    <article class="edition" data-no="009" data-date="2026-12-10" data-title="国标升级点名智能灯具，灯具出口连月转负">
+    <article class="edition " data-no="009" data-date="2026-12-10" data-title="国标升级点名智能灯具，灯具出口连月转负">
 
       <section>
         <div class="sh"><span class="sno">01</span><h2>今日要闻</h2></div>
@@ -1802,6 +1802,7 @@
 <script>
 (function(){
   var arts = Array.prototype.slice.call(document.querySelectorAll('.edition'));
+  arts.sort(function(a, b){ return b.dataset.no.localeCompare(a.dataset.no); });
   var list = document.getElementById('arcList');
   var panel = document.getElementById('arcPanel');
   var btn = document.getElementById('arcBtn');
